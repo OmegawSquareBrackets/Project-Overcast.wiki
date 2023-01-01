@@ -1,10 +1,10 @@
-# Overcast Lore Repository
+### Overcast Lore Repository
 
-## * Entities
+* Entities
 > [The Nomads](https://github.com/OmegawSquareBrackets/Project-Overcast/wiki/Nomads)
 
 
-## * Locations
+* Locations
 
 
-## * Notable Events
+* Notable Events
