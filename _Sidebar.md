@@ -12,6 +12,6 @@
     * [Wave 1 (2039)](The-Wave-1-Outbreak)
     * Wave 2
 
-
-* [Possible Timeline Differences](Possible-Timeline-Differences)
-* [Overcast Events](Overcast-Events)
+* **Misc**
+  * [Possible Timeline Differences](Possible-Timeline-Differences)
+  * [Overcast Events](Overcast-Events)
