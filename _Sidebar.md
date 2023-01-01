@@ -1,5 +1,4 @@
 ### [Overcast Lore Repository](https://github.com/OmegawSquareBrackets/Project-Overcast/wiki)
-
 * **Entities**
   * [The Decedent](Decedent)
   * [The Nomads](Nomads)
