@@ -1,4 +1,4 @@
-### [Overcast Lore Repository](wiki)
+### [Overcast Lore Repository](wiki)](https://github.com/OmegawSquareBrackets/Project-Overcast/wiki)
 
 * Entities
   * [The Decedent](Decedent)
