@@ -6,5 +6,7 @@
 * Factions
   * The Remonition Directive
 * Locations
-* Notable Events
+* Notable Events (Timeline Order)
+  * Wave 1
+  * Wave 2
 * Geocache Entries
