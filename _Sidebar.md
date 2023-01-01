@@ -1,8 +1,8 @@
 ### Overcast Lore Repository
 
 * Entities
-  * The [Decedent](Decedent)
-  * The [Nomads](Nomads)
+  * [The Decedent](Decedent)
+  * [The Nomads](Nomads)
 * Factions
   * The Remonition Directive
 * Locations
