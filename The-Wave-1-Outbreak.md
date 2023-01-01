@@ -1,3 +1,1 @@
-# The Wave 1 Outbreak
-
-**- Description**
+**- Sequence of Events**
