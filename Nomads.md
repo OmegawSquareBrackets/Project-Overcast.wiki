@@ -2,7 +2,7 @@
 
 Automated Service Units, more commonly known as 'Nomads' are Bipedal mech-like beings that roam the Overcast. Height varies from 7 feet to 30 depending on model type, and max speed has also been seen to be as fast as 30 mph, although the speed is typically inversely proportionate to the size. Nomad behaviour towards Decedent has always been seen as hostile, with the unit using any means necessary to eradicate active infected. Behaviour towards humans can vary massively however in most cases they have been seen to display a passive demeanour.
 
-![made with DALL.E](https://imgur.com/a/x4U2GmS)
+![made with DALL.E](https://imgur.com/D3msCUf.gif)
 
 
 **- Origin**
