@@ -2,4 +2,4 @@ Welcome to the Project-Overcast wiki!
 
 The following contains all information on the Overcast Universes Entities, Factions, Locations and Major Events.
 
-![](https://imgur.com/FI8cNNo.gif)
+![](https://imgur.com/dYzolrt.gif)
