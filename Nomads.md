@@ -1,11 +1,11 @@
-*The Nomads
+#The Nomads
 
-**Description
+##Description
 
 ---
 
 
-**Origin
+##Origin
 
 The only countries with resources to manufacture them were the US, UN, Russia and China. All four realized in early testing that for ‘adaptive intelligence’ to be viable, Moderation is required. Various control centers were constructed across the globe with people to monitor and direct how they learnt, but following the second wave this system collapsed.
 
