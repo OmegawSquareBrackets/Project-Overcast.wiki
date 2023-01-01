@@ -7,9 +7,9 @@
 * **Locations**
 * **Notable Events (Timeline Order)**
   * Pre-Overcast
-    * The Second Winter War
+    * [The Second Winter War](The-Second-Winter-War)
   * Post-Overcast
-    * [Wave 1 (2039)](https://github.com/OmegawSquareBrackets/Project-Overcast/wiki/The-Wave-1-Outbreak)
+    * [Wave 1 (2039)](The-Wave-1-Outbreak)
     * Wave 2
 
 
