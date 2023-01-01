@@ -1,1 +1,1 @@
-Decedent
+See [The Wave 1 Outbreak](The-Wave-1-Outbreak)
