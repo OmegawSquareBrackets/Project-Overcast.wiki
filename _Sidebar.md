@@ -9,4 +9,3 @@
 * Notable Events (Timeline Order)
   * [Wave 1 (2039)](https://github.com/OmegawSquareBrackets/Project-Overcast/wiki/The-Wave-1-Outbreak)
   * Wave 2
-  * Geocache Installation
