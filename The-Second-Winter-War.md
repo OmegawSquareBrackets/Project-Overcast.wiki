@@ -1,1 +1,1 @@
-///
+The Second Winter War refers to the 3 year conflict between the Commonwealth Union, Poland and Finland against the USSR in 1977-80, ultimately resulting in the collapse and dissolution of the Soviet Union.
