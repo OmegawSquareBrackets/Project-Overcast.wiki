@@ -1,5 +1,5 @@
 ### Overcast Lore Repository
-* Entities 
+* Entities
   * [The Nomads](Nomads)
   * [The Decedent](Decedent)
 
