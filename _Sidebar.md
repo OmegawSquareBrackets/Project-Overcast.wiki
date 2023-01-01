@@ -8,6 +8,7 @@
 * **Notable Events (Timeline Order)**
   * Pre-Overcast
     * [The Second Winter War](The-Second-Winter-War)
+    * [Greenland Rising](Greenland-Rising)
   * Post-Overcast
     * [Wave 1 (2039)](The-Wave-1-Outbreak)
     * Wave 2
