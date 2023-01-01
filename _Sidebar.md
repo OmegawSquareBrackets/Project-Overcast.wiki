@@ -1,4 +1,4 @@
-### Overcast Lore Repository
+### [Overcast Lore Repository](Home)
 
 * Entities
   * [The Decedent](Decedent)
